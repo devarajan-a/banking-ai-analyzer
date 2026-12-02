@@ -439,12 +439,12 @@ https://banking-ai-analyzer.vercel.app
 
 ### 1. Login Page
 
-![Login Page](screenshots/login.png)
+![Login Page](screenshots/login.png.png)
 
 ### 2. Signup Page
 
-![Signup Page](screenshots/signup.png)
+![Signup Page](screenshots/signup.png.png)
 
 ### 3. AI Chatbot Page
 
-![AI Chatbot](screenshots/chatbot.png)
+![AI Chatbot](screenshots/chatbot.png.png)
