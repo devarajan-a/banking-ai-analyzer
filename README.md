@@ -243,3 +243,34 @@ Authorization: Bearer YOUR_JWT_TOKEN
 ```
 
 **Note:** For the complete list of account and transaction endpoints, refer to the backend controller classes.
+
+## AI Integration – Groq
+
+The Banking AI Analyzer integrates with the **Groq API** to provide AI-powered banking conversations.
+
+### How It Works
+
+1. The user submits a banking-related question through the React frontend.
+2. The frontend sends the question to the Spring Boot backend.
+3. The backend validates the user's JWT authentication.
+4. The backend retrieves the authenticated user's account and transaction information.
+5. The backend sends the relevant banking information and question to the Groq API.
+6. Groq processes the information and generates a natural-language response.
+7. The backend returns the AI-generated response to the frontend.
+
+### AI Configuration
+
+- **AI Provider:** Groq
+- **Model:** `openai/gpt-oss-120b`
+- **API:** Groq Chat Completions API
+
+### Security and Data Handling
+
+- Banking information is retrieved for the authenticated user.
+- Full account numbers are excluded from the AI prompt.
+- The Groq API key is configured through an environment variable.
+- The AI is instructed to use the supplied banking information and avoid inventing financial details.
+
+### AI Analysis
+
+Users can ask questions about their account balances, income, expenses, transactions, and spending categories using natural language.
