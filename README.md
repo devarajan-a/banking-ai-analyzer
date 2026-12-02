@@ -434,3 +434,17 @@ https://banking-ai-analyzer.vercel.app
 2. Render builds and deploys the backend.
 3. Vercel builds and deploys the frontend.
 4. The deployed frontend communicates with the backend API.
+
+## Application Screenshots
+
+### 1. Login Page
+
+![Login Page](screenshots/login.png)
+
+### 2. Signup Page
+
+![Signup Page](screenshots/signup.png)
+
+### 3. AI Chatbot Page
+
+![AI Chatbot](screenshots/chatbot.png)
