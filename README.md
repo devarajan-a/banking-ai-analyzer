@@ -196,3 +196,50 @@ The Banking AI Analyzer uses **TiDB Cloud**, a MySQL-compatible database, to sto
 - TiDB Cloud
 - MySQL-compatible database
 - Spring Data JPA for database operations
+
+## API Documentation
+
+The backend exposes REST APIs for user authentication, account management, transaction management, and AI-powered banking conversations.
+
+### Base URL
+
+**Local Development**
+```text
+http://localhost:8080
+```
+
+**Production**
+```text
+https://banking-ai-analyzer-backend.onrender.com
+```
+
+### Authentication APIs
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/auth/signup` | Register a new user |
+| POST | `/api/auth/login` | Authenticate an existing user |
+
+### AI Chat API
+
+| Method | Endpoint | Description | Authentication |
+|---|---|---|---|
+| POST | `/api/chat/ask` | Send a banking question and receive an AI-generated response | JWT required |
+
+### Account and Transaction APIs
+
+The backend also provides secured REST endpoints for retrieving account information and managing banking transactions.
+
+These endpoints require a valid JWT access token.
+
+### Authentication
+
+Protected APIs use JWT-based authentication.
+
+Include the access token in the request header:
+
+```http
+Authorization: Bearer YOUR_JWT_TOKEN
+```
+
+**Note:** For the complete list of account and transaction endpoints, refer to the backend controller classes.
