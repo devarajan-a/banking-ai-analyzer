@@ -35,3 +35,39 @@ The backend retrieves the authenticated user's financial data and integrates wit
 - **User Data Isolation:** Ensures users can access only their own accounts and transactions.
 - **Responsive User Interface:** Simple and user-friendly interface built with React.
 - **Cloud Deployment:** Frontend hosted on Vercel and backend hosted on Render.
+
+## Technology Stack
+
+### Frontend
+- React.js
+- JavaScript
+- Vite
+- Axios
+- React Router
+- CSS
+
+### Backend
+- Java 17
+- Spring Boot
+- Spring Security
+- Spring Data JPA
+- Maven
+- REST APIs
+
+### Database
+- TiDB Cloud (MySQL Compatible)
+
+### Artificial Intelligence
+- Groq API
+- Model: `openai/gpt-oss-120b`
+
+### Authentication and Security
+- JSON Web Token (JWT)
+- Password Hashing
+- Spring Security
+
+### Deployment and Tools
+- Git and GitHub
+- Render (Backend Hosting)
+- Vercel (Frontend Hosting)
+- Docker
