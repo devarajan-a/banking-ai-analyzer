@@ -115,3 +115,55 @@ Banking AI Analyzer follows a full-stack architecture where the React frontend c
                v
              USER
 ```
+
+## Project Folder Structure
+
+```text
+banking-ai-analyzer/
+│
+├── banking-frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   │   ├── Chatbot.jsx
+│   │   │   ├── Login.jsx
+│   │   │   └── Signup.jsx
+│   │   ├── api.js
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   ├── index.css
+│   │   └── main.jsx
+│   └── package.json
+│
+├── src/
+│   ├── main/
+│   │   ├── java/com/bank/bankingai/
+│   │   │   ├── config/
+│   │   │   ├── controller/
+│   │   │   ├── dto/
+│   │   │   ├── entity/
+│   │   │   ├── exception/
+│   │   │   ├── repository/
+│   │   │   └── service/
+│   │   └── resources/
+│   │       └── application.properties
+│   │
+│   └── test/
+│
+├── Dockerfile
+├── pom.xml
+├── README.md
+└── .gitignore
+```
+
+### Backend Package Responsibilities
+
+- **config:** Application configuration, JWT authentication, and security.
+- **controller:** REST API endpoints.
+- **dto:** Data Transfer Objects for API requests and responses.
+- **entity:** Database entities.
+- **exception:** Global exception handling.
+- **repository:** Database access operations.
+- **service:** Business logic, authentication, account and transaction services, and Groq AI integration.
