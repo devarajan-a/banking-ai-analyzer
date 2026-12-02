@@ -349,3 +349,41 @@ http://localhost:5173
 Open `http://localhost:5173` in your browser.
 
 Register a new account or log in to start using the Banking AI Assistant.
+
+## Environment Variables
+
+The application uses environment variables to configure database connectivity, AI integration, authentication, and frontend API communication.
+
+### Backend Environment Variables
+
+Configure these variables in your backend environment:
+
+| Variable | Description |
+|---|---|
+| `DB_URL` | TiDB Cloud or MySQL database JDBC connection URL |
+| `DB_USERNAME` | Database username |
+| `DB_PASSWORD` | Database password |
+| `GROQ_API_KEY` | API key for Groq AI integration |
+| `JWT_SECRET` | Secret key used for JWT authentication |
+| `PORT` | Backend server port |
+
+### Frontend Environment Variable
+
+Configure this variable in `banking-frontend/.env`:
+
+| Variable | Description |
+|---|---|
+| `VITE_API_URL` | Backend API base URL |
+
+Example for local development:
+
+```env
+VITE_API_URL=http://localhost:8080
+```
+
+### Security Notes
+
+- Never commit `.env` files or secret values to GitHub.
+- Keep database credentials, Groq API keys, and JWT secrets private.
+- Configure production environment variables through the hosting platform's environment settings.
+- Use `.env.example` to document required variable names without exposing actual secrets.
