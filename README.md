@@ -167,3 +167,32 @@ banking-ai-analyzer/
 - **exception:** Global exception handling.
 - **repository:** Database access operations.
 - **service:** Business logic, authentication, account and transaction services, and Groq AI integration.
+
+## Database Design
+
+The Banking AI Analyzer uses **TiDB Cloud**, a MySQL-compatible database, to store user, account, and transaction information.
+
+### Main Database Entities
+
+| Entity | Description |
+|---|---|
+| **User** | Stores user registration and authentication information. |
+| **Account** | Stores banking account details and balance information. |
+| **Transaction** | Stores deposit and withdrawal records, including amounts, categories, descriptions, and transaction dates. |
+
+### Entity Relationships
+
+- One user can have multiple bank accounts.
+- Each bank account belongs to a user.
+- One bank account can have multiple transactions.
+- Each transaction is associated with a bank account.
+
+### Database Name
+
+`banking_ai_analyzer`
+
+### Database Technology
+
+- TiDB Cloud
+- MySQL-compatible database
+- Spring Data JPA for database operations
