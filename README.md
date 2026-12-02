@@ -448,3 +448,13 @@ https://banking-ai-analyzer.vercel.app
 ### 3. AI Chatbot Page
 
 ![AI Chatbot](screenshots/chatbot.png.png)
+
+## Future Enhancements
+
+- **Advanced AI Analysis:** Enable deeper analysis of large transaction histories using Groq AI.
+- **Smart Spending Insights:** Identify spending patterns and provide personalized financial suggestions.
+- **Budget Planning:** Allow users to set monthly budgets and track their spending.
+- **Expense Forecasting:** Predict future expenses based on historical transaction data.
+- **Transaction Search:** Support advanced filtering by date, amount, category, and transaction type.
+- **Data Visualization:** Add interactive charts for income, expenses, and savings.
+- **Improved AI Responses:** Enhance response accuracy, context handling, and token management.
