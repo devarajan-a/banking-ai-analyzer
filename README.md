@@ -7,3 +7,19 @@ Banking AI Analyzer is an AI-powered banking chatbot that helps users understand
 Built using **Java, Spring Boot, React, MySQL-compatible TiDB, and Groq AI**, the application allows users to securely access their account information, explore transaction history, and gain insights into their income, expenses, and spending habits.
 
 Users can simply ask questions in English and receive clear, conversational responses from the AI banking assistant.
+
+## Project Overview
+
+Banking AI Analyzer is a full-stack web application designed to make personal banking information easier to understand through AI-powered conversations.
+
+After registering and logging in, users can interact with the banking assistant to:
+
+- Check their bank account balance.
+- View and understand transaction information.
+- Analyze income and expenses.
+- Explore spending patterns and transaction categories.
+- Ask banking-related questions using natural language.
+
+The application uses JWT-based authentication to protect user accounts and ensure that users can access only their own banking information.
+
+The backend retrieves the authenticated user's financial data and integrates with Groq AI to generate conversational responses.
