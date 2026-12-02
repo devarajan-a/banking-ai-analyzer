@@ -71,3 +71,47 @@ The backend retrieves the authenticated user's financial data and integrates wit
 - Render (Backend Hosting)
 - Vercel (Frontend Hosting)
 - Docker
+
+## System Architecture
+
+Banking AI Analyzer follows a full-stack architecture where the React frontend communicates with the Spring Boot backend through REST APIs.
+
+### Application Workflow
+
+1. **User Interface:** Users interact with the application through the React frontend.
+2. **Authentication:** The backend validates user credentials and issues a JWT token.
+3. **API Requests:** The frontend sends authenticated requests to the Spring Boot backend.
+4. **Data Retrieval:** The backend retrieves the authenticated user's account and transaction information from TiDB Cloud.
+5. **AI Processing:** The backend sends relevant banking information and the user's question to the Groq API.
+6. **AI Response:** Groq generates a natural-language response.
+7. **Display Result:** The backend returns the response to the frontend, where it is displayed in the chat interface.
+
+### Architecture Diagram
+
+```text
+             USER
+               |
+               v
+       REACT FRONTEND
+          (Vercel)
+               |
+          REST API
+               |
+               v
+      SPRING BOOT BACKEND
+           (Render)
+          /          \
+         v            v
+    TIDB CLOUD      GROQ AI
+    DATABASE       (LLM API)
+         \            /
+          \          /
+           v        v
+        AI RESPONSE
+               |
+               v
+        REACT FRONTEND
+               |
+               v
+             USER
+```
