@@ -387,3 +387,50 @@ VITE_API_URL=http://localhost:8080
 - Keep database credentials, Groq API keys, and JWT secrets private.
 - Configure production environment variables through the hosting platform's environment settings.
 - Use `.env.example` to document required variable names without exposing actual secrets.
+
+## Deployment
+
+The Banking AI Analyzer is deployed using Render, Vercel, and TiDB Cloud.
+
+### Deployment Architecture
+
+| Component | Platform |
+|---|---|
+| Frontend | Vercel |
+| Backend | Render |
+| Database | TiDB Cloud |
+| AI Service | Groq API |
+
+### Backend Deployment – Render
+
+- The Spring Boot backend is deployed on Render.
+- Docker is used to build and run the backend.
+- Production environment variables are configured in Render.
+- The backend connects to TiDB Cloud.
+
+**Backend URL:**
+
+https://banking-ai-analyzer-backend.onrender.com
+
+### Frontend Deployment – Vercel
+
+- The React frontend is deployed on Vercel.
+- Vercel builds the frontend using Vite.
+- The `VITE_API_URL` environment variable points to the deployed backend.
+
+**Frontend URL:**
+
+https://banking-ai-analyzer.vercel.app
+
+### Database – TiDB Cloud
+
+- TiDB Cloud hosts the production database.
+- The backend connects using a MySQL-compatible JDBC connection.
+- Database credentials are stored securely as environment variables.
+
+### Deployment Workflow
+
+1. Push code changes to the GitHub `main` branch.
+2. Render builds and deploys the backend.
+3. Vercel builds and deploys the frontend.
+4. The deployed frontend communicates with the backend API.
