@@ -23,3 +23,15 @@ After registering and logging in, users can interact with the banking assistant 
 The application uses JWT-based authentication to protect user accounts and ensure that users can access only their own banking information.
 
 The backend retrieves the authenticated user's financial data and integrates with Groq AI to generate conversational responses.
+
+## Key Features
+
+- **User Registration and Login:** Secure user signup and login functionality.
+- **JWT Authentication:** Protects APIs and user-specific banking information.
+- **Account Information:** Retrieve and check bank account details and balances.
+- **Transaction Analysis:** Ask questions about banking transactions using natural language.
+- **Income and Expense Insights:** Understand deposits, withdrawals, and spending patterns.
+- **AI-Powered Chatbot:** Uses Groq AI to generate conversational responses to banking questions.
+- **User Data Isolation:** Ensures users can access only their own accounts and transactions.
+- **Responsive User Interface:** Simple and user-friendly interface built with React.
+- **Cloud Deployment:** Frontend hosted on Vercel and backend hosted on Render.
