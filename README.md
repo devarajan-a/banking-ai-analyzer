@@ -274,3 +274,78 @@ The Banking AI Analyzer integrates with the **Groq API** to provide AI-powered b
 ### AI Analysis
 
 Users can ask questions about their account balances, income, expenses, transactions, and spending categories using natural language.
+
+## Installation and Setup
+
+Follow these steps to run the Banking AI Analyzer locally.
+
+### Prerequisites
+
+Make sure the following tools are installed:
+
+- Java 17
+- Maven
+- Node.js and npm
+- Git
+- A TiDB Cloud or MySQL-compatible database
+- A Groq API key
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/devarajan-a/banking-ai-analyzer.git
+cd banking-ai-analyzer
+```
+
+### 2. Configure the Backend
+
+Configure the required environment variables for database connectivity, JWT authentication, and Groq API access.
+
+Refer to the Environment Variables section for details.
+
+### 3. Run the Backend
+
+From the project root directory:
+
+```bash
+mvn spring-boot:run
+```
+
+The backend starts at:
+
+```text
+http://localhost:8080
+```
+
+### 4. Configure the Frontend
+
+Open a new terminal:
+
+```bash
+cd banking-frontend
+npm install
+```
+
+Create a `.env` file in the `banking-frontend` directory and configure:
+
+```env
+VITE_API_URL=http://localhost:8080
+```
+
+### 5. Run the Frontend
+
+```bash
+npm run dev
+```
+
+The frontend development server starts at:
+
+```text
+http://localhost:5173
+```
+
+### 6. Access the Application
+
+Open `http://localhost:5173` in your browser.
+
+Register a new account or log in to start using the Banking AI Assistant.
